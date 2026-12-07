@@ -10,7 +10,7 @@ This repository contains the source code for our paper:
 - [2026.12.05] 🏆 RigidAnchor ranked 3rd in the Small-Field-of-View Track of the 2026 National Aerial Vehicle Visual Navigation Challenge (2026 全国飞行器视觉导航挑战赛·小视场赛道).
 - [2026.11.23] 📣 The paper and code of RigidAnchor are coming soon!
 
-The method has also been validated on real-flight infrared imagery and deployed on an 8 GB Jetson Xavier NX, running at 5 Hz end-to-end.
+The method has also been validated on real-flight infrared imagery and deployed on an 8 GB Jetson Xavier NX. 
 
 ## Acknowledgments
 
